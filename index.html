@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ambientes Sanos y Protegidos</title>
+
+    <!-- Fuente -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   
+    <main class="book">
+
+        <section class="page active">
+
+            <div class="hero">
+
+                <div class="logo">
+                    <!-- Aquí pondremos el logo -->
+                </div>
+
+                <h1>Ambientes Sanos y Protegidos</h1>
+
+                <h2>Conocer es el primer paso para proteger.</h2>
+
+                <div class="hero-image">
+                    <img src="portada.jpg" alt="Ambientes Sanos y Protegidos"> 
+                </div>
+
+                <p class="welcome">
+
+                    Bienvenido(a).
+
+                    En este curso conocerás los conceptos fundamentales sobre el abuso sexual, sus actores, las formas en que puede presentarse y algunos mitos frecuentes.
+
+                    El propósito es fortalecer la prevención y promover entornos seguros y protectores para niñas, niños y adolescentes.
+
+                </p>
+
+                <button id="startBtn">
+
+                    Comenzar curso →
+                         
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="page">
+
+    <div class="content">
+
+        <div class="chapter">
+            Tema 1 de 4
+        </div>
+
+        <h2>¿Qué es el abuso sexual?</h2>
+
+        <img src="concepto.jpg" alt="Concepto" class="topic-image">
+
+        <div class="text-box">
+
+            <p>
+                El abuso sexual es cualquier acción de naturaleza sexual realizada sin el consentimiento libre e informado de la persona o aprovechándose de una situación de vulnerabilidad.
+            </p>
+
+            <p>
+                En el caso de niños, niñas y adolescentes, ocurre cuando un adulto o una persona con mayor edad, poder o autoridad los involucra en actividades sexuales que no comprenden, para las cuales no están preparados o a las que no pueden consentir libremente.
+            </p>
+
+            <p>
+                El objetivo del agresor es obtener satisfacción sexual, vulnerando los derechos, la dignidad y el desarrollo integral de la víctima.
+            </p>
+
+        </div>
+
+        <div class="remember">
+
+            <strong>📌 Recuerda</strong>
+
+            <p>
+                El abuso sexual nunca es responsabilidad de la víctima. La protección de niños, niñas y adolescentes es un compromiso de todos.
+            </p>
+
+        </div>
+
+        <button class="nextBtn">
+            Continuar →
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- CAPÍTULO 2 - ACTORES DEL ABUSO SEXUAL -->
+<!-- ===================================================== -->
+
+<section class="page" id="actores">
+
+    <div class="hero">
+
+        <span class="chapter">Capítulo 2</span>
+
+        <h1>Actores del abuso sexual</h1>
+
+        <p class="hero-text">
+            En una situación de abuso sexual intervienen diferentes actores.
+            Haz clic sobre cada tarjeta para conocer cuál es su papel.
+        </p>
+
+        <!-- Tarjetas -->
+
+        <div class="actor-grid">
+
+            <button class="actor-card" onclick="mostrarActor('abusador', this)">
+
+                <div class="actor-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <h3>El abusador</h3>
+
+                <p>Haz clic para conocer más.</p>
+
+            </button>
+
+            <button class="actor-card" onclick="mostrarActor('victima',this)">
+
+                <div class="actor-icon">
+                    <i class="fas fa-child"></i>
+                </div>
+
+                <h3>La víctima</h3>
+
+                <p>Haz clic para conocer más.</p>
+
+            </button>
+
+            <button class="actor-card" onclick="mostrarActor('secundaria',this)">
+
+                <div class="actor-icon">
+                    <i class="fas fa-user-group"></i>
+                </div>
+
+                <h3>Víctima secundaria</h3>
+
+                <p>Haz clic para conocer más.</p>
+
+            </button>
+
+            <button class="actor-card" onclick="mostrarActor('complice', this)">
+
+                <div class="actor-icon">
+                    <i class="fas fa-user-secret"></i>
+                </div>
+
+                <h3>El cómplice</h3>
+
+                <p>Haz clic para conocer más.</p>
+
+            </button>
+
+        </div>
+
+        <!-- Panel -->
+
+        <div class="actor-panel" id="actorPanel">
+
+            <div class="panel-icon">
+
+                <i class="fas fa-hand-pointer"></i>
+
+            </div>
+
+            <h2>Selecciona un actor</h2>
+
+            <p>
+                Haz clic sobre cualquiera de las tarjetas para descubrir
+                quiénes intervienen en una situación de abuso sexual.
+            </p>
+
+        </div>
+
+        <button class="nextBtn">
+            Continuar →
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     CAPÍTULO 3 - FORMAS DE ABUSO SEXUAL
+===================================================== -->
+
+<section class="page">
+
+    <div class="content">
+
+        <div class="chapter">
+            Tema 3 de 4
+        </div>
+
+        <h1>Formas de abuso sexual</h1>
+
+        <p class="hero-text">
+            El abuso sexual puede manifestarse de diferentes
+            maneras. Conocerlas permite reconocer situaciones
+            de riesgo y fortalecer la prevención.
+        </p>
+
+
+        <div class="formas-grid">
+
+
+            <!-- CONTACTO FÍSICO -->
+
+            <div class="forma-card">
+
+                <div class="forma-icon">
+                    <i class="fas fa-hand"></i>
+                </div>
+
+                <h3>Contacto físico</h3>
+
+                <p>
+                    Incluye conductas de naturaleza sexual
+                    que implican contacto físico y que son
+                    impuestas a un niño, niña o adolescente.
+                </p>
+
+            </div>
+
+
+            <!-- EXPOSICIÓN -->
+
+            <div class="forma-card">
+
+                <div class="forma-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+
+                <h3>Exposición</h3>
+
+                <p>
+                    Puede incluir mostrar contenido sexual
+                    o exponer a niños, niñas o adolescentes
+                    a situaciones de naturaleza sexual.
+                </p>
+
+            </div>
+
+
+            <!-- MEDIOS DIGITALES -->
+
+            <div class="forma-card">
+
+                <div class="forma-icon">
+                    <i class="fas fa-mobile-screen"></i>
+                </div>
+
+                <h3>Medios digitales</h3>
+
+                <p>
+                    Puede presentarse mediante mensajes,
+                    imágenes, solicitudes o interacciones
+                    de contenido sexual a través de internet.
+                </p>
+
+            </div>
+
+
+            <!-- EXPLOTACIÓN -->
+
+            <div class="forma-card">
+
+                <div class="forma-icon">
+                    <i class="fas fa-shield-halved"></i>
+                </div>
+
+                <h3>Explotación sexual</h3>
+
+                <p>
+                    Comprende situaciones en las que se
+                    utiliza a un niño, niña o adolescente
+                    con fines de explotación sexual.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- RECUERDA -->
+
+        <div class="remember">
+
+            <strong>📌 Recuerda</strong>
+
+            <p>
+                El abuso sexual no siempre implica contacto
+                físico. También puede ocurrir mediante
+                manipulación, exposición o medios digitales.
+            </p>
+
+        </div>
+
+
+        <!-- PREGUNTA -->
+
+        <div class="quiz-formas">
+
+            <h2>
+                💡 Comprueba lo aprendido
+            </h2>
+
+            <p>
+                ¿El abuso sexual puede ocurrir sin contacto físico?
+            </p>
+
+
+            <button class="respuesta-forma"
+                    onclick="responderForma(this, true)">
+
+                Sí, también puede presentarse mediante
+                exposición, manipulación o medios digitales.
+
+            </button>
+
+
+            <button class="respuesta-forma"
+                    onclick="responderForma(this, false)">
+
+                No, siempre debe existir contacto físico.
+
+            </button>
+
+        </div>
+
+
+        <button class="nextBtn">
+            Continuar →
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CAPÍTULO 4 - FALSAS CREENCIAS
+===================================================== -->
+
+<section class="page">
+
+    <div class="content">
+
+        <div class="chapter">
+            Tema 4 de 4
+        </div>
+
+        <h1>Falsas creencias sobre el abuso sexual</h1>
+
+        <p class="hero-text">
+            Algunas ideas equivocadas pueden dificultar la
+            prevención, identificación y atención del abuso sexual.
+            Haz clic en cada tarjeta para descubrir la realidad.
+        </p>
+
+
+        <!-- =========================
+             MITO 1
+        ========================== -->
+
+        <button class="mito-card"
+                onclick="mostrarMito(this)">
+
+            <div class="mito-cabecera">
+
+                <div class="mito-icono">
+                    ❌
+                </div>
+
+                <div>
+
+                    <span class="mito-label">
+                        MITO
+                    </span>
+
+                    <h3>
+                        "El abuso sexual solo ocurre con desconocidos."
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="mito-realidad">
+
+                <strong>✅ REALIDAD</strong>
+
+                <p>
+                    El abuso sexual también puede ser cometido
+                    por personas conocidas o cercanas al niño,
+                    niña o adolescente.
+                </p>
+
+            </div>
+
+        </button>
+
+
+        <!-- =========================
+             MITO 2
+        ========================== -->
+
+        <button class="mito-card"
+                onclick="mostrarMito(this)">
+
+            <div class="mito-cabecera">
+
+                <div class="mito-icono">
+                    ❌
+                </div>
+
+                <div>
+
+                    <span class="mito-label">
+                        MITO
+                    </span>
+
+                    <h3>
+                        "Si no habla, significa que no ocurrió."
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="mito-realidad">
+
+                <strong>✅ REALIDAD</strong>
+
+                <p>
+                    El miedo, las amenazas, la vergüenza,
+                    la confusión o la dependencia pueden
+                    dificultar que una víctima revele lo ocurrido.
+                </p>
+
+            </div>
+
+        </button>
+
+
+        <!-- =========================
+             MITO 3
+        ========================== -->
+
+        <button class="mito-card"
+                onclick="mostrarMito(this)">
+
+            <div class="mito-cabecera">
+
+                <div class="mito-icono">
+                    ❌
+                </div>
+
+                <div>
+
+                    <span class="mito-label">
+                        MITO
+                    </span>
+
+                    <h3>
+                        "La víctima es responsable de lo ocurrido."
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="mito-realidad">
+
+                <strong>✅ REALIDAD</strong>
+
+                <p>
+                    La responsabilidad del abuso corresponde
+                    a quien lo comete. Nunca debe culparse
+                    a la víctima por lo sucedido.
+                </p>
+
+            </div>
+
+        </button>
+
+
+        <!-- =========================
+             MITO 4
+        ========================== -->
+
+        <button class="mito-card"
+                onclick="mostrarMito(this)">
+
+            <div class="mito-cabecera">
+
+                <div class="mito-icono">
+                    ❌
+                </div>
+
+                <div>
+
+                    <span class="mito-label">
+                        MITO
+                    </span>
+
+                    <h3>
+                        "El abuso siempre deja señales visibles."
+                    </h3>
+
+                </div>
+
+            </div>
+
+            <div class="mito-realidad">
+
+                <strong>✅ REALIDAD</strong>
+
+                <p>
+                    No siempre existen señales físicas visibles.
+                    Por eso es importante prestar atención a cambios
+                    emocionales, conductuales y otras señales de alerta.
+                </p>
+
+            </div>
+
+        </button>
+
+
+        <!-- =========================
+             RECUERDA
+        ========================== -->
+
+        <div class="remember">
+
+            <strong>📌 Recuerda</strong>
+
+            <p>
+                Conocer y cuestionar las falsas creencias
+                ayuda a construir ambientes más seguros,
+                protectores y libres de culpabilización.
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             PREGUNTA FINAL
+        ========================== -->
+
+        <div class="quiz-mitos">
+
+            <h2>
+                🧠 Comprueba lo aprendido
+            </h2>
+
+            <p>
+                ¿Cuál de las siguientes afirmaciones es correcta?
+            </p>
+
+            <button
+                class="respuesta-mito"
+                onclick="responderMito(this, false)">
+
+                El abuso sexual siempre es cometido por
+                una persona desconocida.
+
+            </button>
+
+            <button
+                class="respuesta-mito"
+                onclick="responderMito(this, true)">
+
+                La responsabilidad del abuso nunca
+                corresponde a la víctima.
+
+            </button>
+
+            <button
+                class="respuesta-mito"
+                onclick="responderMito(this, false)">
+
+                Si una víctima no habla inmediatamente,
+                significa que el abuso no ocurrió.
+
+            </button>
+
+        </div>
+
+
+        <button class="nextBtn">
+            Continuar →
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     EVALUACIÓN FINAL
+===================================================== -->
+
+<section class="page">
+
+    <div class="content evaluacion">
+
+        <div class="chapter">
+            Evaluación final
+        </div>
+
+        <h1>🎯 Comprueba lo aprendido</h1>
+
+        <p class="hero-text">
+            Responde las siguientes preguntas para comprobar
+            cuánto aprendiste durante el curso.
+        </p>
+
+
+        <!-- PREGUNTA 1 -->
+
+        <div class="pregunta-final">
+
+            <span class="numero-pregunta">01</span>
+
+            <h3>
+                ¿Qué es el abuso sexual?
+            </h3>
+
+            <label>
+                <input type="radio" name="p1" value="0">
+                Una situación que únicamente ocurre cuando existe
+                violencia física.
+            </label>
+
+            <label>
+                <input type="radio" name="p1" value="1">
+                Una acción de naturaleza sexual que vulnera los
+                derechos de una persona.
+            </label>
+
+            <label>
+                <input type="radio" name="p1" value="0">
+                Un conflicto familiar.
+            </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 2 -->
+
+        <div class="pregunta-final">
+
+            <span class="numero-pregunta">02</span>
+
+            <h3>
+                ¿Quién puede cometer abuso sexual?
+            </h3>
+
+            <label>
+                <input type="radio" name="p2" value="0">
+                Únicamente una persona desconocida.
+            </label>
+
+            <label>
+                <input type="radio" name="p2" value="1">
+                Puede ser una persona conocida o cercana a la víctima.
+            </label>
+
+            <label>
+                <input type="radio" name="p2" value="0">
+                Solamente un docente.
+            </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 3 -->
+
+        <div class="pregunta-final">
+
+            <span class="numero-pregunta">03</span>
+
+            <h3>
+                ¿Cuál es un factor de protección?
+            </h3>
+
+            <label>
+                <input type="radio" name="p3" value="0">
+                El silencio frente a situaciones de riesgo.
+            </label>
+
+            <label>
+                <input type="radio" name="p3" value="1">
+                La comunicación, la confianza y las redes de apoyo.
+            </label>
+
+            <label>
+                <input type="radio" name="p3" value="0">
+                La falta de supervisión.
+            </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 4 -->
+
+        <div class="pregunta-final">
+
+            <span class="numero-pregunta">04</span>
+
+            <h3>
+                ¿Cuál de las siguientes afirmaciones es correcta?
+            </h3>
+
+            <label>
+                <input type="radio" name="p4" value="0">
+                La víctima es responsable de lo ocurrido.
+            </label>
+
+            <label>
+                <input type="radio" name="p4" value="0">
+                Si la víctima no habla, significa que no ocurrió.
+            </label>
+
+            <label>
+                <input type="radio" name="p4" value="1">
+                La responsabilidad del abuso corresponde a quien lo comete.
+            </label>
+
+        </div>
+
+
+        <!-- PREGUNTA 5 -->
+
+        <div class="pregunta-final">
+
+            <span class="numero-pregunta">05</span>
+
+            <h3>
+                ¿Quiénes tienen responsabilidad en la protección
+                de niños, niñas y adolescentes?
+            </h3>
+
+            <label>
+                <input type="radio" name="p5" value="0">
+                Únicamente la familia.
+            </label>
+
+            <label>
+                <input type="radio" name="p5" value="0">
+                Únicamente la institución educativa.
+            </label>
+
+            <label>
+                <input type="radio" name="p5" value="1">
+                La familia, la institución educativa, el Estado
+                y la sociedad.
+            </label>
+
+        </div>
+
+
+        <!-- BOTÓN -->
+
+        <button class="btn-evaluacion" onclick="calcularResultado()">
+            Finalizar evaluación ✓
+        </button>
+
+
+        <!-- RESULTADO -->
+
+        <div id="resultadoEvaluacion" class="resultado-evaluacion">
+
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
